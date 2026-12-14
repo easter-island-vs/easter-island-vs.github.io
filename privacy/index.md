@@ -27,10 +27,12 @@ We do not sell your data, and we add no analytics tools of our own. The game doe
 Online game data is stored with our hosting provider, Supabase, in the United States. Some settings, such as your display name and plane colour, are stored on your phone.
 
 ## How long we keep it
-We keep game records so you can reopen results and keep your history with other players. The network codes above are deleted automatically once they are out of date. You can ask us to delete your data at any time.
+We keep game records so you can reopen results and keep your history with other players. The network codes above are deleted automatically once they are out of date. You can delete your data at any time, as described below.
 
 ## Your choices
-Delete the app to remove what is stored on your phone. To delete your online game data, email us at the address below with your display name and roughly when you played. Deleting the app does not by itself delete server records. To report another player's name, email us too.
+**Delete your data in the app:** open Settings and tap **Delete my data**. This deletes your account, your display name and your personal records, including question reports. Games you played with other people stay in their history, where you appear as "Deleted player": your points and the answers you matched remain, and the exact text you typed is removed. Games only you were in are deleted. It can't be undone. If you play online again afterwards, the game creates a new account. Copies in our hosting provider's backups and logs expire on their own schedule, and information Google collected for ads is handled under Google's policy.
+
+Deleting the app removes what is stored on your phone, but does not by itself delete server records. If you can't use the button, email us at the address below with your display name and roughly when you played. To report another player's name, email us too.
 
 ## Children
 The game is not directed at children under 13, and we do not knowingly collect data from them.
