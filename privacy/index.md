@@ -37,4 +37,4 @@ The game is not directed at children under 13, and we do not knowingly collect d
 We may update this policy. The date at the top shows the latest version.
 
 ## Contact
-[r4fth9crbp@privaterelay.appleid.com](mailto:r4fth9crbp@privaterelay.appleid.com)
+[picker_sheep_8c@icloud.com](mailto:picker_sheep_8c@icloud.com)

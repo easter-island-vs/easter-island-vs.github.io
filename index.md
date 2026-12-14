@@ -6,4 +6,4 @@ title: Easter Island VS
 A guessing game you play with friends in Messages and in the app.
 
 - [Privacy Policy](privacy/)
-- Support: [r4fth9crbp@privaterelay.appleid.com](mailto:r4fth9crbp@privaterelay.appleid.com)
+- Support: [picker_sheep_8c@icloud.com](mailto:picker_sheep_8c@icloud.com)
